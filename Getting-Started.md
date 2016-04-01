@@ -5,7 +5,7 @@
 
 It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on Visual Studio Team Services (*VSTS*) or Team Foundation Server 2015 (*TFS*).
 
-To know more about *BugGuardian* take a look at its [documentation](https://github.com/n3wt0n/BugGuardian/wiki).
+To know more about *BugGuardian* take a look at [its documentation](https://github.com/n3wt0n/BugGuardian/wiki).
 
 ##Filters##
 **BugGuardian.MVC** provides two different ActionFilters to automatically intercept unhandled exception:
