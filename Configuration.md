@@ -12,3 +12,5 @@ To use a filter, you need to add the following line of code to the **App_Start/F
 Of course, if you want the unhandled exception to be reported like a Task work item instead of a Bug work item, just register the second filter:
 
 `filters.Add(new BugGuardianTaskHandleErrorAttribute());`
+
+PS: remember to remove or comment out the default Asp.net MVC *HandleErrorAttribute*
