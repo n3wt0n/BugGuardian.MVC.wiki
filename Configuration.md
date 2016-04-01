@@ -13,4 +13,13 @@ Of course, if you want the unhandled exception to be reported like a Task work i
 
 `filters.Add(new BugGuardianTaskHandleErrorAttribute());`
 
-PS: remember to remove or comment out the default Asp.net MVC *HandleErrorAttribute*
+Remember to remove or comment out the default Asp.net MVC *HandleErrorAttribute*.
+The final *RegisterGlobalFilters* should probably look like this:
+
+```
+public static void RegisterGlobalFilters(GlobalFilterCollection filters)
+{            
+    filters.Add(new BugGuardianBugHandleErrorAttribute());    
+    //filters.Add(new BugGuardianTaskHandleErrorAttribute());
+}
+```
