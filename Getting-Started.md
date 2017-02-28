@@ -1,5 +1,5 @@
 # Getting Started
-**BugGuardian.MVC** is the officiale *BugGuardian* extension for integrating it into your ASP.NET MVC web application.
+**BugGuardian.MVC** is the official *BugGuardian* extension for integrating it into your ASP.NET MVC web application.
 
 **BugGuardian** is a library written in C#, targeting NetStandard 1.1, and it supports any application using .Net Framework 4.5 and above as well ass UWP apps (Windows 10) and .Net Core.
 
