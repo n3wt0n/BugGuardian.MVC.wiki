@@ -35,8 +35,8 @@ These are the parameters format and meaning.
 
 *Password*: the password for the user you want to use
 
-*Collection*: optional value. Is the name of the Team Project Collection which contains the Team Project you want to have the bugs created in. Default value is "DefaultCollection"
+*CollectionName*: optional value. Is the name of the Team Project Collection which contains the Team Project you want to have the bugs created in. Default value is "DefaultCollection"
 
-*Project*: the name of the Team Project in which you want to create the bugs
+*ProjectName*: the name of the Team Project in which you want to create the bugs
 
 *AvoidMultipleReport*: optional. When set to true, if the same exception is thrown multiple times it will be reported only once to VSTS/TFS and a counter will increased (in the Bug title and in its history). When set to false, if the same exception is thrown more than once it will be reported every time as a new bug. Default value is true.
