@@ -1,9 +1,9 @@
-#Filter Configuration
+# Filter Configuration
 
 **BugGuardian.MVC** provides two different ActionFilters to automatically intercept unhandled exception:
 
-+ BugGuardianBugHandleErrorAttribute: it reports the unhandled exception as Bug to *VSTS*/*TFS*
-+ BugGuardianTaskHandleErrorAttribute: it reports the unhandled exception as Task to *VSTS*/*TFS*
++ BugGuardianBugHandleErrorAttribute: it reports the unhandled exception as Bug
++ BugGuardianTaskHandleErrorAttribute: it reports the unhandled exception as Task
 
 To use a filter, you need to add the following line of code to the **App_Start/FilterConfig.cs** class within the **RegisterGlobalFilters** method:
 
