@@ -36,7 +36,7 @@ These are the parameters format and meaning.
 
 - for Azure DevOps, you need to:
   - enable the Alternate Credentials and put here the username, or
-  - create a Personal Access token and use its value here
+  - create a Personal Access token (more info [here](personal-access-tokens)) and use its value here
 - for Azure DevOps Server and TFS just use a "normal" username. 
 
 In both cases, the user must have the permission to create work items on the project you want to interact with
