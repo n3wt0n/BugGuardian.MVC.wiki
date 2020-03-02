@@ -5,7 +5,7 @@ It automates the process of handling unhandled exceptions allowing to report the
 
 To know more about *BugGuardian* take a look at [its documentation](https://github.com/n3wt0n/BugGuardian/wiki).
 
-##Filters##
+## Filters
 **BugGuardian.MVC** provides two different ActionFilters to automatically intercept unhandled exception:
 
 + BugGuardianBugHandleErrorAttribute: it reports the unhandled exception as Bug
